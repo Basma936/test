@@ -45,8 +45,20 @@
 
 
 
-age = int(input())
-print(f'{120 - age} years till 120')
+# age = int(input())
+# print(f'{120 - age} years till 120')
 
-if (age > 0):
-    print("T")
+# if (age > 0):
+#     print("T")
+
+def is_valid(username, password):
+    
+    if username == "user" and password == "qweasd" :
+        return True
+    elif username == "admin" :
+        return True
+    else : return False
+
+name = "Basmala"
+last = "Hassan"
+print(name, last)

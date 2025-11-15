@@ -3,6 +3,7 @@
  #include <iostream>
  #include <algorithm>
  #include <numeric>
+ #include <string>
  using namespace std;
  int main()
  {
@@ -130,7 +131,7 @@ int d = 5; // initiation
 
 
 // int arr5 [] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
-// int size = sizeof(arr5)/sizeof(arr4[0]);
+// int size = sizeof(arr5)/sizeof(arr5[0]);
 
 // int n; cin >> n;
 // int arr6 [n][n]; 
@@ -404,6 +405,104 @@ int d = 5; // initiation
 //     cout << i << " ";
 //   }
 // }
+                                      // SESSION (string):
+// string name; cin >> name;
+// if (name.length() == 0){
+//   cout << "empty";
+// }
+// for (int i = 0; i < name.length(); i++)
+// {
+//   cout << name[i] << " ";
+// }
+// for (char n : name)
+// {
+//   cout << n;
+// }
+// for (char b : name)
+// {
+//   if (b >= 'A' && b <= 'Z'){
+//     cout << b;
+//   }
+// }
+// char z = 'a';
+// int count = 0;
+// for (char i : name)
+// {
+//   if (i == z)
+//   {
+//     count++;
+  
+//   }
+// }
+// cout << count << endl;
+// transform(name.begin(), name.end(), name.begin(), ::toupper);
+// cout << name << endl;
+// transform(name.begin(), name.end(), name.begin(), ::tolower);
+// cout << name << endl;
+
+// reverse(name.begin(), name.end());
+// cout << name << endl;
+
+// int left = 0; int right = name.length() - 1;
+// while(left < right)
+// {
+//   swap(name[left], name[right]);
+//   left++;
+//   right--;
+// }
+// cout << name << endl;
+//Palindrome :
+// int left = 0; int right = name.length() - 1;
+// for (int i = 0; i < name.length(); i++)
+// {
+//   if (name[left] != name[right])
+//   {
+//     return false;
+//     left++;
+//     right--;
+//   }
+// }
+// return true;
+// int x = 24;
+// //#include <string>(
+// string y = to_string(x);
+
+// string a = "123.456";
+// int b = stoi(a);
+// cout << b << endl;
+// double c = stod(a);
+// cout << c << endl;
+
+// string text = "Hello My World";
+// string look = "my";
+// bool isFound = false;
+// for (int i = 0; i <= text.length() - look.length(); i++)
+// {
+//   if(text.substr(i, look.length()) == look)
+//   {
+//     isFound = true;
+//     cout << isFound << endl;
+//     break;
+//   }
+// }
+// size_t result = text.find(look);    //  بستخدمها علشان find هتطلعلي رقم ومستخدمتش int علشان ممكن لو الكلمه مش موجوده فيطلعلي رقم مش موجود
+// if (result != string::npos)         // (string::npos) معناها غير موجود
+// {
+//   cout << "found" << endl;
+// }
+// else cout << "not found" << endl;
+
+
+// string n1 = "abc abc abc";
+// string n2 = "abc";
+// string n3 = "xyz";
+// size_t pos = 0;
+// while((pos = n1.find(n2, pos)) != string::npos)
+// {
+//   replace(pos, n2.length(), n3);
+//   pos += n3.length();
+// }
+
 
 
 

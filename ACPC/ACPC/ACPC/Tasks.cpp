@@ -124,12 +124,12 @@
  //}
 
 
-// THIRD SESSION :
-#include <iostream>
-#include <algorithm>
-using namespace std;
-int main()
-{
+// // THIRD SESSION :
+// #include <iostream>
+// #include <algorithm>
+// using namespace std;
+// int main()
+// {
   // Problem 1:
   // int size; cin >> size;
   // int arr[size];
@@ -307,25 +307,326 @@ int main()
 // }
 // if (j == m) {cout << "YES";}
 // else {cout << "NO";}
-                  // Problem 9 :
-int n, m; cin >> n >> m;
-char arr[n][m];
-for (int i = 0; i < n; i++)
-{
-  for (int j = 0; j < m; j++)
-  {
-    cin >> arr[i][j];
-  }
-}
-int x, y; cin >> x >> y;
-x -= 1; y -= 1;
-for (int i = x - 1; i <= x + 1; i++)
-{
-  for (int j = j - 1; j <= y + 1; j++)
-  {
+//                   // Problem 9 :
+// int n, m; cin >> n >> m;
+// char arr[n][m];
+// for (int i = 0; i < n; i++)
+// {
+//   for (int j = 0; j < m; j++)
+//   {
+//     cin >> arr[i][j];
+//   }
+// }
+// int x, y; cin >> x >> y;
+// x -= 1; y -= 1;
+// for (int i = x - 1; i <= x + 1; i++)
+// {
+//   for (int j = j - 1; j <= y + 1; j++)
+//   {
     
-  }
-}
+//   }
+// }
 
-    return 0;
+//     return 0;
+// }
+
+
+//FOURTH SESSION:
+// #include <iostream>
+// #include <vector>
+// #include <algorithm>
+// using namespace std;
+// int main()
+// {
+                                // Problem 1:
+// string n; cin >> n;
+// string m; cin >> m;
+// cout << n.length() << " " << m.length() << endl;
+// cout << n << " " << m;
+                             // Problem 2:
+// int a; cin >> a;
+// vector<string> arr(a);
+// for (int i = 0; i < a; i++)
+// {
+//   cin >> arr[i];
+// }
+// for (string c : arr)
+// {
+//   if (c.length() > 10)
+//   {
+//     cout << c[0] << c.length()-2 << c[c.length()-1] << endl;
+//   }
+//   else cout << c << endl;
+// }
+                            // Problem 3:
+// string x; cin >> x;
+// string y = "YES";
+// int left = 0; int right = x.length() - 1;
+// while(left < right)
+// {
+//   if (x[left] != x[right])
+//   {
+//     y = "NO";
+//     break;
+//   }
+//   left++;
+//   right--;
+// }
+// cout << y;
+                            // Problem 4:
+// int n; cin >> n;
+// for (int i = 0; i < n; i++)
+// {
+// string x, y;
+// cin >> x >> y;
+// string result = "";
+// int size = max(x.length(), y.length());
+// for (int i = 0; i < size; i++)
+// {
+//   if (i >= x.length()){
+//      result += y[i] ;
+//      continue;
+//     }
+//   if (i >= y.length()){
+//    result += x[i];
+//    continue;
+//   }
+//   result += x[i];
+//   result += y[i];
+// }
+// cout << result << endl;
+// }
+           // Another Solution :
+// int n = x.length() + y.length();
+// for (int i = 0; i < n; i++)
+// {
+//   if (i < x.length())
+//   {
+//     cout << x[i];
+//   }
+//   if (i < y.length())
+//   {
+//     cout << y[i];
+//   }
+// }
+                              //Problem 5:
+// string word; cin >> word;
+// string target = "hello";
+// int index = 0;
+// string result = "";
+// for (int i = 0; i < word.length(); i++)
+// {
+//   if (target[index] == word[i])
+//   {
+//     result += word[i];
+//     index++;
+//   }
+// }
+// if (result == target) cout << "YES";
+// else cout << "NO";
+                           //Problem 6:
+// string x; cin >> x;
+// string y[] = {"username", "pwd", "profile", "role", "key"};
+// int index = 0;
+
+// for (int i = 0; i < x.length(); i++)
+// {
+//   if (index >= 5) break;
+  
+//   if (y[index] == x.substr(i, y[index].length()))
+//   {
+//     y[index] += ": ";
+//     int index2 = x.find('&', (i + y[index].length())-1);
+//     y[index] += x.substr((i + y[index].length())-1, index2 - ((i + y[index].length())-1));
+//     index++;
+//   }
+// }
+// for (string c : y)
+// {
+//   cout << c << endl;
+// }
+                                //Problem 7:
+// #include <algorithm>
+// string text; cin >> text;
+// int freq[256] = {0};
+// for (int i = 0; i < text.length(); i++)
+// {
+//   freq[text[i]]++;
+
+// }
+// int res = min({(freq['E'] + freq['e']) , (freq['G'] + freq['g']), (freq['Y'] + freq['y']), (freq['P'] +freq['p']), (freq['T'] + freq['t'])});
+// cout << res;
+
+// return 0;
+// }
+
+
+//5s SESSION:
+#include <iostream>
+#include <vector>
+using namespace std;
+                            // Problem 2:
+// long long SumOp(int x, int n)
+// {
+//   long long y = 1;
+//   long long res = 0;
+//   for (int i = 2; i <= n; i += 2)
+//   {
+//     res += y * x * x;
+//     y = y * x * x;
+//   }
+//   return res;
+// }
+// int main()
+// {
+//   int x, n;
+//   cin >> x >> n;
+//   cout << SumOp(x, n);
+
+//   return 0;
+// }
+                            // Problem 3:
+// void OP(int n, char c)
+// {
+//   for (int i = 0; i < n; i++)
+//   {
+//     cout << c << " ";
+//   }
+//   cout << endl;
+// }
+// int main()
+// {
+//   int x; cin >> x;
+//   for (int i = 0; i < x; i++)
+//   {
+//   int n; char c;
+//   cin >> n >> c;
+//   OP(n, c);
+//   }
+
+//   return 0;
+// }
+                                 // Problem 4:
+// #include <string>
+// void LuckyNum(int x, int y)
+// {
+//   string res = ""; int n;
+//   char arr[] = {'0', '1', '2', '3', '5', '6', '8', '9'};
+//   for (int i = x; i <= y; i++)
+//   {
+//     n = 0;
+//     string str = to_string(i);
+//     for (int j = 0; j < 8; j++)
+//     {
+//       if (str.find(arr[j]) == string::npos)
+//       {
+//         n++;
+//       }
+//     }
+//    if ((str.find('4') != string::npos || str.find('7') != string::npos) && n == 8)
+//    {
+//     res = str;
+//     cout << res << " ";
+//    }
+//   }
+//   if (res == "")
+//   {
+//     cout << -1;
+//   }
+// }
+// int main()
+// {
+//   int x, y;
+//   cin >> x >> y;
+//   LuckyNum(x, y);
+
+//   return 0;
+// }
+
+                                  // Problem 5:
+// void SumOfDigits(int n, int a, int b)
+// {
+//   int sum; int res = 0;
+//   for (int i = 1; i <= n; i++)
+//   {
+//     sum = 0;
+//     for (int j = i; j > 0;)
+//     {
+//       sum += j % 10;
+//       j /= 10;
+//     }
+//     if (sum >= a && sum <= b) {res += i;}
+//   }
+//   cout << res;
+// }
+// int main()
+// {
+//   int n, a, b;
+//   cin >> n >> a >> b;
+//   SumOfDigits(n, a, b);
+// }
+                              // Problem 6:
+// void Swap(vector<vector<int>> arr, int x, int y)
+// {
+//   x--; y--;
+//   int z;
+//   for (int j = 0; j < arr[0].size(); j++)
+//   {
+//     z = arr[x][j];
+//     arr[x][j] = arr[y][j];
+//     arr[y][j] = z;
+//   }
+//   int s;
+//   for (int i = 0; i < arr.size(); i++)
+//   {
+//     int s;
+//     s = arr[i][x];
+//     arr[i][x] = arr[i][y];
+//     arr[i][y] = s;
+    
+//   }
+//   for (int i = 0; i < arr.size(); i++)
+//   {
+//     for (int j = 0; j < arr[i].size(); j++)
+//     {
+//       cout << arr[i][j] << " ";
+//     }
+//     cout << endl;
+//   }
+// }
+
+// int main()
+// {
+//   int n, x, y; cin >> n >> x >> y;
+//   vector<vector<int>> arr(n, vector<int>(n));
+//   for (int i = 0; i < arr.size(); i++)
+//   {
+//     for (int j = 0; j < arr[i].size(); j++)
+//     {
+//       cin >> arr[i][j];
+//     }
+//   }
+//   Swap(arr, x, y);
+// }
+                                  // Problem 7:
+void MinMax(int* arr, int n)
+{
+  int min = arr[0];
+  int max = arr[0];
+  for (int i = 0; i < n; i++)
+  {
+    if (arr[i] < min) min = arr[i];
+    if (arr[i] > max) max = arr[i];
+  }
+  cout << min << " " << max;
+}
+int main()
+{
+  int n; cin >> n;
+  int* arr = new int[n];
+  for (int i = 0; i < n; i++)
+  {
+    cin >> arr[i];
+  }
+  MinMax(arr, n);
 }
